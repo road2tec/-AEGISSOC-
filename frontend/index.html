@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="aegis">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AegisSOC: an adaptive AI-powered Security Operations Center for colleges and small organizations." />
+    <title>AegisSOC | Adaptive AI-Powered Security Operations Center</title>
+    <script>
+      // Apply the saved theme before first paint so there is no flash of the wrong theme.
+      // Keep THEMES in sync with src/theme/themes.ts.
+      (function () {
+        var THEMES = ["aegis", "sentinel", "cipher", "lagoon", "midnight"];
+        var theme = "aegis";
+        try {
+          var saved = window.localStorage.getItem("aegissoc-theme");
+          if (saved && THEMES.indexOf(saved) !== -1) theme = saved;
+        } catch (e) {}
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

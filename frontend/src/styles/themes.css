@@ -1,0 +1,251 @@
+/*
+ * AegisSOC theme tokens.
+ *
+ * Every colour is an RGB triplet ("r g b") so Tailwind can add alpha:
+ *   colors.brand[500] = "rgb(var(--brand-500) / <alpha-value>)"
+ * Each theme is one [data-theme="..."] block. The inline script in
+ * index.html sets data-theme on <html> before first paint.
+ * See docs/THEMES.md for how to add a theme.
+ */
+
+/* ---------- Shared light defaults (status colours, neutrals) ---------- */
+:root,
+[data-theme] {
+  --page: 246 248 252;
+  --surface: 255 255 255;
+  --tint-1: 241 245 249; /* subtle fill: table header, hover row, input fill */
+  --tint-2: 226 232 240; /* default border */
+  --tint-3: 203 213 225; /* strong border / divider */
+  --ink: 15 23 42;
+  --ink-soft: 51 65 85;
+  --ink-muted: 87 101 124;
+
+  --success: 22 163 74;
+  --success-soft: 220 252 231;
+  --success-ink: 21 128 61;
+  --warning: 217 119 6;
+  --warning-soft: 254 243 199;
+  --warning-ink: 146 64 14;
+  --danger: 220 38 38;
+  --danger-soft: 254 226 226;
+  --danger-ink: 185 28 28;
+
+  --primary-ink: 255 255 255;
+  --sidebar-ink: 226 232 240;
+  --sidebar-muted: 148 163 184;
+
+  color-scheme: light;
+}
+
+/* ---------- 1. Aegis (default light): shield blue + signal cyan ---------- */
+:root,
+[data-theme="aegis"] {
+  /* solid gradient fills behind white text/icons (icon tiles, CTA, step numbers) */
+  --grad-from: 37 99 235;
+  --grad-to: 14 116 144;
+  --brand-50: 239 246 255;
+  --brand-100: 219 234 254;
+  --brand-200: 191 219 254;
+  --brand-300: 147 197 253;
+  --brand-400: 96 165 250;
+  --brand-500: 59 130 246;
+  --brand-600: 37 99 235;
+  --brand-700: 29 78 216;
+  --brand-800: 30 64 175;
+  --brand-900: 30 58 138;
+  --brand-950: 23 37 84;
+
+  --accent-50: 236 254 255;
+  --accent-100: 207 250 254;
+  --accent-200: 165 243 252;
+  --accent-300: 103 232 249;
+  --accent-400: 34 211 238;
+  --accent-500: 6 182 212;
+  --accent-600: 8 145 178;
+  --accent-700: 14 116 144;
+  --accent-800: 21 94 117;
+  --accent-900: 22 78 99;
+  --accent-950: 8 51 68;
+
+  --page: 245 248 255;
+  --primary: 29 78 216;
+  --primary-hover: 30 64 175;
+  --glow: 59 130 246;
+  --sidebar-from: 23 37 84;
+  --sidebar-to: 15 23 42;
+}
+
+/* ---------- 2. Sentinel (light): guard green + caution amber ---------- */
+[data-theme="sentinel"] {
+  /* solid gradient fills behind white text/icons (icon tiles, CTA, step numbers) */
+  --grad-from: 5 150 105;
+  --grad-to: 180 83 9;
+  --brand-50: 236 253 245;
+  --brand-100: 209 250 229;
+  --brand-200: 167 243 208;
+  --brand-300: 110 231 183;
+  --brand-400: 52 211 153;
+  --brand-500: 16 185 129;
+  --brand-600: 5 150 105;
+  --brand-700: 4 120 87;
+  --brand-800: 6 95 70;
+  --brand-900: 6 78 59;
+  --brand-950: 2 44 34;
+
+  --accent-50: 255 251 235;
+  --accent-100: 254 243 199;
+  --accent-200: 253 230 138;
+  --accent-300: 252 211 77;
+  --accent-400: 251 191 36;
+  --accent-500: 245 158 11;
+  --accent-600: 217 119 6;
+  --accent-700: 180 83 9;
+  --accent-800: 146 64 14;
+  --accent-900: 120 53 15;
+  --accent-950: 69 26 3;
+
+  --page: 244 250 247;
+  --primary: 4 120 87;
+  --primary-hover: 6 95 70;
+  --glow: 16 185 129;
+  --sidebar-from: 2 44 34;
+  --sidebar-to: 15 23 42;
+}
+
+/* ---------- 3. Cipher (light): encryption violet + fuchsia ---------- */
+[data-theme="cipher"] {
+  /* solid gradient fills behind white text/icons (icon tiles, CTA, step numbers) */
+  --grad-from: 124 58 237;
+  --grad-to: 162 28 175;
+  --brand-50: 245 243 255;
+  --brand-100: 237 233 254;
+  --brand-200: 221 214 254;
+  --brand-300: 196 181 253;
+  --brand-400: 167 139 250;
+  --brand-500: 139 92 246;
+  --brand-600: 124 58 237;
+  --brand-700: 109 40 217;
+  --brand-800: 91 33 182;
+  --brand-900: 76 29 149;
+  --brand-950: 46 16 101;
+
+  --accent-50: 253 244 255;
+  --accent-100: 250 232 255;
+  --accent-200: 245 208 254;
+  --accent-300: 240 171 252;
+  --accent-400: 232 121 249;
+  --accent-500: 217 70 239;
+  --accent-600: 192 38 211;
+  --accent-700: 162 28 175;
+  --accent-800: 134 25 143;
+  --accent-900: 112 26 117;
+  --accent-950: 74 4 78;
+
+  --page: 248 246 255;
+  --primary: 109 40 217;
+  --primary-hover: 91 33 182;
+  --glow: 139 92 246;
+  --sidebar-from: 46 16 101;
+  --sidebar-to: 24 16 48;
+}
+
+/* ---------- 4. Lagoon (light): network teal + coral rose ---------- */
+[data-theme="lagoon"] {
+  /* solid gradient fills behind white text/icons (icon tiles, CTA, step numbers) */
+  --grad-from: 13 148 136;
+  --grad-to: 190 18 60;
+  --brand-50: 240 253 250;
+  --brand-100: 204 251 241;
+  --brand-200: 153 246 228;
+  --brand-300: 94 234 212;
+  --brand-400: 45 212 191;
+  --brand-500: 20 184 166;
+  --brand-600: 13 148 136;
+  --brand-700: 15 118 110;
+  --brand-800: 17 94 89;
+  --brand-900: 19 78 74;
+  --brand-950: 4 47 46;
+
+  --accent-50: 255 241 242;
+  --accent-100: 255 228 230;
+  --accent-200: 254 205 211;
+  --accent-300: 253 164 175;
+  --accent-400: 251 113 133;
+  --accent-500: 244 63 94;
+  --accent-600: 225 29 72;
+  --accent-700: 190 18 60;
+  --accent-800: 159 18 57;
+  --accent-900: 136 19 55;
+  --accent-950: 76 5 25;
+
+  --page: 243 250 250;
+  --primary: 15 118 110;
+  --primary-hover: 17 94 89;
+  --glow: 20 184 166;
+  --sidebar-from: 4 47 46;
+  --sidebar-to: 15 23 42;
+}
+
+/* ---------- 5. Midnight (dark): indigo + cyan on deep navy ----------
+ * The brand/accent scales are re-ordered for a dark page: 50-300 are dark
+ * tints (backgrounds), 700-950 are light (text), so classes such as
+ * bg-brand-50 / text-brand-700 stay readable without per-component dark
+ * variants.
+ */
+[data-theme="midnight"] {
+  /* solid gradient fills behind white text/icons (icon tiles, CTA, step numbers) */
+  --grad-from: 79 70 229;
+  --grad-to: 14 116 144;
+  --brand-50: 30 27 75;
+  --brand-100: 37 35 95;
+  --brand-200: 55 48 140;
+  --brand-300: 79 70 229;
+  --brand-400: 99 102 241;
+  --brand-500: 110 115 245;
+  --brand-600: 129 140 248;
+  --brand-700: 165 180 252;
+  --brand-800: 199 210 254;
+  --brand-900: 224 231 255;
+  --brand-950: 238 242 255;
+
+  --accent-50: 8 51 68;
+  --accent-100: 22 78 99;
+  --accent-200: 21 94 117;
+  --accent-300: 14 116 144;
+  --accent-400: 8 145 178;
+  --accent-500: 6 182 212;
+  --accent-600: 34 211 238;
+  --accent-700: 103 232 249;
+  --accent-800: 165 243 252;
+  --accent-900: 207 250 254;
+  --accent-950: 236 254 255;
+
+  --page: 9 13 26;
+  --surface: 17 24 39;
+  --tint-1: 24 33 52;
+  --tint-2: 39 50 74;
+  --tint-3: 61 75 104;
+  --ink: 241 245 249;
+  --ink-soft: 203 213 225;
+  --ink-muted: 156 170 192;
+
+  --success: 34 197 94;
+  --success-soft: 20 54 38;
+  --success-ink: 134 239 172;
+  --warning: 245 158 11;
+  --warning-soft: 66 45 10;
+  --warning-ink: 252 211 77;
+  --danger: 239 68 68;
+  --danger-soft: 72 22 26;
+  --danger-ink: 252 165 165;
+
+  --primary: 79 70 229;
+  --primary-hover: 99 102 241;
+  --glow: 99 102 241;
+  --sidebar-from: 17 24 48;
+  --sidebar-to: 9 13 26;
+  --sidebar-ink: 226 232 240;
+  --sidebar-muted: 148 163 184;
+
+  color-scheme: dark;
+}
