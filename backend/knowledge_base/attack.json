@@ -1,0 +1,6 @@
+[
+  {"ref": "T1110", "title": "MITRE ATT&CK T1110 - Brute Force",
+   "text": "Adversaries may use brute force techniques to gain access to accounts when passwords are unknown or when password hashes are obtained. Repeated failed logins, many usernames tried from one source IP."},
+  {"ref": "T1046", "title": "MITRE ATT&CK T1046 - Network Service Discovery",
+   "text": "Adversaries may attempt to get a listing of services running on remote hosts, for example by port scanning. Many distinct destination ports and denied connections from one source."}
+]

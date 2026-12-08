@@ -37,6 +37,16 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   } catch {
     throw new ApiError(0, 'Cannot reach the AegisSOC backend. Check that the API server is running.')
   }
+  if (res.status === 401 && token && !path.startsWith('/api/auth/')) {
+    // Expired or revoked session: drop it and go back to sign-in.
+    setToken(null)
+    try {
+      window.localStorage.removeItem('aegissoc-user')
+    } catch {
+      /* ignore */
+    }
+    window.location.assign('/login')
+  }
   if (!res.ok) {
     let detail = res.statusText || 'Request failed'
     try {
@@ -61,6 +71,7 @@ export const api = {
       method: 'POST',
       body: JSON.stringify({ name, email, password }),
     }),
+  logout: () => request<{ ok: boolean }>('/api/auth/logout', { method: 'POST' }),
   alerts: (filters: AlertFilters = {}) => {
     const q = new URLSearchParams()
     Object.entries(filters).forEach(([k, val]) => val && q.set(k, String(val)))

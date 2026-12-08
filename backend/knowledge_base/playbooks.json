@@ -1,0 +1,8 @@
+[
+  {"ref": "PB-BRUTE-FORCE", "title": "Playbook: brute-force login attempts", "technique": "T1110",
+   "text": "Repeated failed logins against one or more accounts from a source IP.",
+   "action": "Block the source IP at the firewall and review the targeted accounts for successful logins; reset passwords if any succeeded."},
+  {"ref": "PB-PORT-SCAN", "title": "Playbook: network service scanning", "technique": "T1046",
+   "text": "Connections to many destination ports or many denied connections from one source.",
+   "action": "Block the scanning source IP at the perimeter firewall and check the scanned hosts for exposed services."}
+]

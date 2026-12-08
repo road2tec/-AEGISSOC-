@@ -1,0 +1,15 @@
+services:
+  mongo:
+    image: mongo:8
+    volumes: [mongo-data:/data/db]
+  api:
+    build: .
+    env_file: .env
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+    ports: ["8000:8000"]
+    volumes: [models:/app/models]
+    depends_on: [mongo]
+volumes:
+  mongo-data:
+  models:

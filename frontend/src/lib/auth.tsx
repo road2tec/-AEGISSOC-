@@ -47,6 +47,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       login: async (email, password) => accept(await api.login(email, password)),
       register: async (name, email, password) => accept(await api.register(name, email, password)),
       logout: () => {
+        // Revoke the token server-side; the local session is cleared either way.
+        if (getToken()) api.logout().catch(() => undefined)
         setToken(null)
         try {
           window.localStorage.removeItem(USER_KEY)
